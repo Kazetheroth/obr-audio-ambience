@@ -1,0 +1,12 @@
+{
+  "name": "Audio Ambience",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "action": {
+    "title": "Audio Ambience",
+    "icon": "/icon.svg",
+    "popover": "/",
+    "height": 630,
+    "width": 430
+  }
+}
